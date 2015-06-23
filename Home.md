@@ -11,6 +11,7 @@
   * Bridging the Gulf
   * Unboxed values as first-class citizens
   * Semantics of lazy evaluation
+  * Parametricity and unboxing with unpointed types
 
 ### Questions/Approaches
 
