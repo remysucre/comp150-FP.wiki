@@ -3,7 +3,7 @@ Welcome to the comp150-FP wiki!
 ### Related Work
 [Seqaid](http://www.fremissant.net/proj/seqaid/seqaid.html#r2)
 [Leaky](http://www.fremissant.net/proj/leaky/leaky.html)
-strictness pragma (ongoing) google summer of code
+[A Strict language pragma for GHC (ongoing)](http://www.google-melange.com/gsoc/project/details/google/gsoc2015/adamse/5668600916475904)
 
 ### Questions/Approaches
 
