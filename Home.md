@@ -17,6 +17,9 @@
   * Structuring DFS Algorithms (structuring lazy state; another on the edge)
   * Also look at citations of these papers: Wadler & Hughes original paper.
 
+### Strictness Analysis
+Difficult to make it work in such a way that you could do whole-program analysis.  How many versions of program do you analyze?  How do you optimize across program boundaries?  Worker/wrapper introduces multiple entry-points into the function. 
+
 ### Questions/Approaches
 
 * Collect a set of programs with strictness annotations
@@ -55,8 +58,6 @@
      * Can we be smarter about how genes are created?
    * Can we use MCMC-based search techniques ala Aiken's paper on super optimizers?
 
-* Find appropriate related work
-  * Strictness analysis
 
 * Keep all work in version control system
 
