@@ -1,7 +1,14 @@
 ### Related Work
-[Seqaid](http://www.fremissant.net/proj/seqaid/seqaid.html#r2)
-[Leaky](http://www.fremissant.net/proj/leaky/leaky.html)
-[A Strict language pragma for GHC (ongoing)](http://www.google-melange.com/gsoc/project/details/google/gsoc2015/adamse/5668600916475904)
+* [Seqaid](http://www.fremissant.net/proj/seqaid/seqaid.html#r2)
+* [Leaky](http://www.fremissant.net/proj/leaky/leaky.html)
+* [A Strict language pragma for GHC (ongoing)](http://www.googlemelange.com/gsoc/project/details/google/gsoc2015/adamse/5668600916475904)
+* Colin Runciman, Lag and Drop.  Careful analysis of the space usage in lazy functional languages.
+* Andre Voellmy (Paul Hudak's student from Yale) ICFP 2014? Haskell Symposium 2014?  Making GHC so a web server written in Haskell runs really fast.
+* John Launchbury
+  * Reversing Abstract Interpretations
+  * Projections for Polymorphic Strictness Analysis
+  * Implementing Projection Based Strictness Analysis
+
 
 ### Questions/Approaches
 
@@ -35,6 +42,7 @@
      * Leverage information from strictness analysis?
        * [GHC Demand Analysis](https://ghc.haskell.org/trac/ghc/wiki/Commentary/Compiler/Demand)
      * Only consider adding certain kinds of annotations?
+     * Focus on portions of programs that are involved in hot spots?
    * How far can we get with brute force search?
    * Measure effectiveness of Diogenes' approach (genetic programming) on collected programs/examples
      * Can we be smarter about how genes are created?
