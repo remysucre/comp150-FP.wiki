@@ -32,6 +32,7 @@ strictness pragma (ongoing) google summer of code
    * How can we limit the size of this search space? 
      * Cap the number of annotations?
      * Leverage information from strictness analysis?
+       * [GHC Demand Analysis](https://ghc.haskell.org/trac/ghc/wiki/Commentary/Compiler/Demand)
      * Only consider adding certain kinds of annotations?
    * How far can we get with brute force search?
    * Measure effectiveness of Diogenes' approach (genetic programming) on collected programs/examples
