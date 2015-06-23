@@ -8,7 +8,8 @@
   * Reversing Abstract Interpretations
   * Projections for Polymorphic Strictness Analysis
   * Implementing Projection Based Strictness Analysis
-
+  * Bridging the Gulf
+  * Unboxed values as first-class citizens
 
 ### Questions/Approaches
 
