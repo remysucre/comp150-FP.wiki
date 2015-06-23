@@ -8,17 +8,46 @@ strictness pragma (ongoing) google summer of code
 ### Questions/Approaches
 
 * Collect a set of programs with strictness annotations
+  * Build set of test inputs of increasing size
   * Measure performance of these programs with and without strictness annotations
 
 * Collect a set of libraries with strictness annotations
-  * Consider building test harnesses for these libraries.
+  * Build test harnesses for these libraries.
+  * Build set of test inputs of increasing size
+  * Measure performance of these programs with and without strictness annotations
 
 * Create a catalog of canonical examples of space-leaks
+  * foldl
+  * accumulating parameters
 
-* Questions to answer
+* Create a test harness for measuring (see Chapter 25, Real World Haskell)
+  * running time
+  * space usage
+
+* Questions
    * How many strictness annotations appear in each program?
      * bang-patterns, strict fields, calls to seq, calls to rnf, irrefutable patterns
    * Are all the annotations necessary?  (Does the performance change if we remove some/all annotations?)
    * How big is the search space of strictness annotations?
-     * How can we limit the size of this search space? 
+   * How can we limit the size of this search space? 
+     * Cap the number of annotations?
+     * Leverage information from strictness analysis?
+     * Only consider adding certain kinds of annotations?
+   * How far can we get with brute force search?
+   * Measure effectiveness of Diogenes' approach (genetic programming) on collected programs/examples
+     * Can we be smarter about how genes are created?
+   * Can we use MCMC-based search techniques ala Aiken's paper on super optimizers?
 
+* Find appropriate related work
+  * Strictness analysis
+
+* Keep all work in version control system
+
+* Have all experiments output all relevant configuration information
+   * date run
+   * program
+   * program inputs
+   * program transformations (strictness annotations added, if any, etc)
+   * total running time
+   * memory usage over time
+   * machine statistics and load
