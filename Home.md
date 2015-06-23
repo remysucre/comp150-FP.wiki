@@ -57,6 +57,10 @@ Difficult to make it work in such a way that you could do whole-program analysis
    * Measure effectiveness of Diogenes' approach (genetic programming) on collected programs/examples
      * Can we be smarter about how genes are created?
    * Can we use MCMC-based search techniques ala Aiken's paper on super optimizers?
+   * May want to have multiple versions of functions: how to decide how many and which one to use?
+   * Separate first-order from higher-order cases?
+   * Separate mono- and polymorphic cases?
+ 
 
 
 * Keep all work in version control system
