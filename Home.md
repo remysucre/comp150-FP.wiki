@@ -10,6 +10,7 @@
   * Implementing Projection Based Strictness Analysis
   * Bridging the Gulf
   * Unboxed values as first-class citizens
+  * Semantics of lazy evaluation
 
 ### Questions/Approaches
 
