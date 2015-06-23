@@ -13,7 +13,8 @@
   * Semantics of lazy evaluation
   * Parametricity and unboxing with unpointed types
   * Lazy Functional State Threads  (State Monad done right in a lazy setting. State doesn't have to be strict)
-  * Representing Demand by Partial Projections
+  * Representing Demand by Partial Projections (on the edge)
+  * Structuring DFS Algorithms (structuring lazy state; another on the edge)
 
 ### Questions/Approaches
 
