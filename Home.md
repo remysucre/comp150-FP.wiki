@@ -4,7 +4,7 @@
 * [A Strict language pragma for GHC (ongoing)](http://www.googlemelange.com/gsoc/project/details/google/gsoc2015/adamse/5668600916475904)
 * Colin Runciman, Lag and Drop.  Careful analysis of the space usage in lazy functional languages.
 * Andre Voellmy (Paul Hudak's student from Yale) ICFP 2014? Haskell Symposium 2014?  Making GHC so a web server written in Haskell runs really fast.
-* John Launchbury
+* John Launchbury (consider in order by publication date)
   * Reversing Abstract Interpretations
   * Projections for Polymorphic Strictness Analysis
   * Implementing Projection Based Strictness Analysis
