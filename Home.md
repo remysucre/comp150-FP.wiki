@@ -12,6 +12,8 @@
   * Unboxed values as first-class citizens
   * Semantics of lazy evaluation
   * Parametricity and unboxing with unpointed types
+  * Lazy Functional State Threads  (State Monad done right in a lazy setting. State doesn't have to be strict)
+  * Representing Demand by Partial Projections
 
 ### Questions/Approaches
 
