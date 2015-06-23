@@ -10,6 +10,9 @@
   * Measure performance of these programs with and without strictness annotations
 
 * Collect a set of libraries with strictness annotations
+  * Sources:
+     * Mentioned in Real World Haskell
+     * Mentioned in many downloaded programs.
   * Build test harnesses for these libraries.
   * Build set of test inputs of increasing size
   * Measure performance of these programs with and without strictness annotations
