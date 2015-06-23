@@ -1,5 +1,3 @@
-Welcome to the comp150-FP wiki!
-
 ### Related Work
 [Seqaid](http://www.fremissant.net/proj/seqaid/seqaid.html#r2)
 [Leaky](http://www.fremissant.net/proj/leaky/leaky.html)
@@ -26,7 +24,7 @@ Welcome to the comp150-FP wiki!
 
 * Questions
    * How many strictness annotations appear in each program?
-     * bang-patterns, strict fields, calls to seq, calls to rnf, irrefutable patterns
+     * bang-patterns, strict fields, calls to seq, calls to rnf, irrefutable patterns, $! $!!
    * Are all the annotations necessary?  (Does the performance change if we remove some/all annotations?)
    * How big is the search space of strictness annotations?
    * How can we limit the size of this search space? 
