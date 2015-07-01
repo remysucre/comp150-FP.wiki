@@ -16,6 +16,7 @@
   * Representing Demand by Partial Projections (on the edge)
   * Structuring DFS Algorithms (structuring lazy state; another on the edge)
   * Also look at citations of these papers: Wadler & Hughes original paper.
+     * Wadler and Hughes, Projections for Strictness Analysis, FPCA LNCS 274, 1987.
 
 ### Strictness Analysis
 Difficult to make it work in such a way that you could do whole-program analysis.  How many versions of program do you analyze?  How do you optimize across program boundaries?  Worker/wrapper introduces multiple entry-points into the function. 
